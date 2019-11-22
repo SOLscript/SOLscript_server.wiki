@@ -422,6 +422,72 @@
 
 ---
 
+###  **POST**: 사용량 분석
+> ## /mypage/usage
+
+
+> ``reqest``   
+
+```
+{
+	"screenTime":
+	{
+		"youtube":2000,
+		"wave":12000
+	}	
+}
+```
+
+> ``response``
+
+```
+// 200 ok 
+{
+    "message": "success",
+    "data":{
+        "usage": [
+            {
+                "name": "youtube",
+                "time": {
+                    "7": 0,
+                    "8": 0,
+                    "9": 0,
+                    "10": 0,
+                    "11": 16000
+                }
+            },
+            {
+                "name": "wave",
+                "time": {
+                    "7": 0,
+                    "8": 0,
+                    "9": 0,
+                    "10": 0,
+                    "11": 96000
+                }
+            }
+        ]
+}
+
+// 409
+{
+  message:"invaild data",
+  data:{
+
+  }
+}
+
+// 500
+{
+  message:"server error",
+  data:{
+
+  }
+}
+```
+
+---
+
 ###  **GET**: 전체 구독 내역
 > ## /mypage/sublist
 
