@@ -546,7 +546,7 @@
 
 ---
 
-###  **GET/POST**: 시용량 분석
+###  **GET/POST**: 사용량 분석
 > ## /mypage/sublist
 
 
