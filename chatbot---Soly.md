@@ -7,7 +7,7 @@
 
 ## 
 
-> ``reqest``   
+> ``request``   
 
 ```
 {  
@@ -33,8 +33,9 @@
 
 ## 
 
-> ``reqest``   
+> ``request``   
 
+```
 ```
 {  
  queryTxt : "챗봇에게 발화 던지기"
