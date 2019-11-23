@@ -56,3 +56,46 @@
 ```
 
 ---
+
+### **GET**: 간략한 이번달 총 사용금액
+> ## /home/total
+
+
+## 
+
+> ``reqest``   
+
+```
+
+```
+
+> ``response``  
+
+```
+// 200 ok 
+{
+    "message": "success",
+    "data":{
+         "totalPrice": 38800
+     }
+}
+
+// 409
+{
+  message:"invaild data",
+  data:{
+
+  }
+}
+
+// 500
+{
+  message:"server error",
+  data:{
+
+  }
+}
+```
+
+---
+
