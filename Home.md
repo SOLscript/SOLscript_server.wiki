@@ -98,4 +98,74 @@
 ```
 
 ---
+### **GET**: 간략한 사용량 분석
+> ## /home/usage
+
+
+## 
+
+> ``reqest``   
+
+```
+
+```
+
+> ``response``  
+
+```
+// 200 ok 
+{
+    "message": "success",
+    "data": {
+        "usage": [
+            {
+                "title": "Youtube",
+                "image": "https://modoctest.s3.ap-northeast-2.amazonaws.com/1574506673972.png",
+                "price": 20000,
+                "type": "month",
+                "score": -46
+            },
+            {
+                "title": "NAVER Cloud",
+                "image": "https://modoctest.s3.ap-northeast-2.amazonaws.com/1574506673972.png",
+                "price": 20000,
+                "type": "month",
+                "score": -67
+            },
+            {
+                "title": "Netflix",
+                "image": "https://modoctest.s3.ap-northeast-2.amazonaws.com/1574506673972.png",
+                "price": 20000,
+                "type": "month",
+                "score": -88
+            },
+            {
+                "title": "풀무원",
+                "image": "https://modoctest.s3.ap-northeast-2.amazonaws.com/1574507027962.jpeg",
+                "price": 5000,
+                "type": "month",
+                "score": 20
+            }
+        ]
+    }
+}
+
+// 409
+{
+  message:"invaild data",
+  data:{
+
+  }
+}
+
+// 500
+{
+  message:"server error",
+  data:{
+
+  }
+}
+```
+
+
 
