@@ -39,7 +39,7 @@ GET /home
 
   }
 }
-
+```
 > Fail : 500
 ```json
 {
@@ -150,6 +150,7 @@ GET /home/usage
 
   }
 }
+```
 ```json
 > Fail : 500
 {
